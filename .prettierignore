@@ -1,0 +1,10 @@
+node_modules
+.next
+dist
+build
+yarn-error.log
+npm-debug.log*
+pnpm-debug.log*
+*.lock
+.DS_Store
+coverage
